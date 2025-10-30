@@ -16,6 +16,9 @@
     "@nuxt/content": "^3.7.1",
     "@nuxt/image": "^1.11.0",
     "@nuxt/ui": "^4.1.0",
+    "@oxc-minify/binding-win32-x64-msvc": "^0.95.0",
+    "@oxc-parser/binding-win32-x64-msvc": "^0.95.0",
+    "@oxc-transform/binding-win32-x64-msvc": "^0.95.0",
     "@standard-schema/spec": "^1.0.0",
     "@vueuse/nuxt": "^13.9.0",
     "better-sqlite3": "^12.4.1",
@@ -24,13 +27,15 @@
     "zod": "^4.1.12"
   },
   "devDependencies": {
+    "@iconify-json/vscode-icons": "^1.2.33",
     "@nuxt/eslint": "^1.9.0",
     "eslint": "^9.38.0",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.1.2"
   },
   "resolutions": {
-    "unimport": "4.1.1"
+    "unimport": "4.1.1",
+    "@oxc-parser/binding-win32-x64-msvc": "0.95.0"
   },
   "packageManager": "pnpm@10.19.0"
 }

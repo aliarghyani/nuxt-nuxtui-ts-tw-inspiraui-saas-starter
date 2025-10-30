@@ -27,7 +27,11 @@ export default defineNuxtConfig({
         '/'
       ],
       crawlLinks: true
-    }
+    },
+    experimental: {
+      wasm: true
+    },
+    logLevel: 3 // Reduce verbosity to suppress minor errors
   },
 
   eslint: {
